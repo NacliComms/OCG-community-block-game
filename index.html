@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Build the Blocks to a Stronger Community</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- ===================== START SCREEN ===================== -->
+  <section id="start-screen" class="screen">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="blob blob-d"></div>
+
+    <div class="panel">
+      <img class="logo" src="assets/gallery_logo.png" alt="Our Community Gallery — by the People's Association">
+
+      <h1 class="title">Build the Blocks to a Stronger Community</h1>
+
+      <p class="lede">Move the player left and right. Catch the <span class="hl-good">positive</span> community
+        blocks, dodge the <span class="hl-bad">negative</span> ones. You've got 30 seconds — go!</p>
+
+      <div class="how-to">
+        <div class="how-to-item">
+          <span class="chip chip-good">+1</span>
+          <span>Catch good values</span>
+        </div>
+        <div class="how-to-item">
+          <span class="chip chip-bad">−1</span>
+          <span>Avoid the bad ones</span>
+        </div>
+      </div>
+
+      <button id="start-btn" class="btn btn-primary">START</button>
+    </div>
+  </section>
+
+  <!-- ===================== GAME SCREEN ===================== -->
+  <section id="game-screen" class="screen hidden">
+
+    <div id="hud">
+      <div class="hud-pill" id="timer-pill">
+        <span class="hud-label">TIME</span>
+        <span id="timer-value">30</span>
+      </div>
+      <div class="hud-pill" id="score-pill">
+        <span class="hud-label">SCORE</span>
+        <span id="score-value">0</span>
+      </div>
+    </div>
+
+    <div id="canvas-wrap">
+      <canvas id="game-canvas"></canvas>
+
+      <div id="touch-controls">
+        <button id="left-btn" class="touch-btn" aria-label="Move left">
+          <svg viewBox="0 0 24 24"><path d="M15 4L7 12L15 20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button id="right-btn" class="touch-btn" aria-label="Move right">
+          <svg viewBox="0 0 24 24"><path d="M9 4L17 12L9 20" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ===================== END SCREEN ===================== -->
+  <section id="end-screen" class="screen hidden">
+    <div class="blob blob-a"></div>
+    <div class="blob blob-b"></div>
+    <div class="blob blob-c"></div>
+    <div class="blob blob-d"></div>
+
+    <div class="panel">
+      <h1 class="title">🎉 Great Job!</h1>
+      <p class="result-line">You collected <span id="final-score">0</span> Community Blocks!</p>
+      <p class="lede">Every positive action helps build a stronger and more caring community.</p>
+      <button id="play-again-btn" class="btn btn-primary">PLAY AGAIN</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
